@@ -59,11 +59,15 @@ function Navbar() {
     <header className="nav-header">
       <div className="container nav-row">
         <a href="#top" className="nav-brand">
-          <span className="nav-badge">
-            <Zap size={18} strokeWidth={2.4} />
-          </span>
+          <img 
+            src="/owl.png" 
+            alt="ElectroHogar" 
+            className="nav-brand-icon" 
+            width="50" 
+            height="50"
+          />
           <span className="nav-brand-text">
-            Electro<span className="nav-brand-accent">Hogar</span>
+            Electro<span className="nav-brand-accent">Mec</span>
           </span>
         </a>
         <nav className="nav-links">
@@ -84,26 +88,36 @@ function Hero() {
   return (
     <section id="top" className="hero">
       <div className="container hero-grid">
+
         <div>
           <h1 className="hero-title">
             Corriente segura para
             <span className="hero-highlight"> cada rincón</span> de tu hogar
           </h1>
+
           <p className="hero-lead">
             Instalaciones, reparaciones y mantenimiento eléctrico residencial.
             Diagnóstico claro, trabajo certificado y garantía real, sin
             sorpresas en la factura.
           </p>
+
           <div className="hero-actions">
             <a className="btn-primary" href="tel:0989759636">
               <Phone size={17} strokeWidth={2.4} />
               Llamar ahora
             </a>
-            <a className="btn-ghost" href="https://wa.me/593989759636" target="_blank" rel="noopener noreferrer">
+
+            <a
+              className="btn-ghost"
+              href="https://wa.me/593989759636"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <MessageCircle size={17} strokeWidth={2.2} />
               WhatsApp
             </a>
           </div>
+
           <ul className="hero-meta">
             <li><MapPin size={15} /> Quito y valles aledaños</li>
             <li><Clock3 size={15} /> Respuesta el mismo día</li>
@@ -112,25 +126,13 @@ function Hero() {
         </div>
 
         <div className="hero-visual">
-          <svg viewBox="0 0 320 320" fill="none">
-            <circle cx="160" cy="160" r="150" className="ring-outer" />
-            <circle cx="160" cy="160" r="112" className="ring-inner" />
-            <path className="trace" d="M40 100 H120 V160" stroke="var(--gold)" strokeWidth="2" />
-            <path className="trace2" d="M280 220 H200 V160" stroke="var(--navy-600)" strokeWidth="2" />
-            <path
-              d="M172 90 L128 172 H156 L148 230 L200 148 H172 Z"
-              fill="var(--gold)"
-              className="bolt"
-            />
-          </svg>
-          <div className="float-card float-top">
-            <ShieldCheck size={16} color="var(--gold-deep)" />
-            <span>Instalación normada</span>
-          </div>
-          <div className="float-card float-bottom">
-            <Clock3 size={16} color="var(--gold-deep)" />
-            <span>Mismo día</span>
-          </div>
+          <video
+            src="/videos/owl.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
+          />
         </div>
       </div>
     </section>
@@ -158,13 +160,7 @@ function Services() {
     <section id="servicios" className="section">
       <div className="container">
         <div className="sec-head">
-          <span className="sec-eyebrow">Catálogo de servicios</span>
-          <h2 className="sec-title">Todo lo eléctrico, resuelto en una sola visita</h2>
-          <p className="sec-sub">
-            Desde un tomacorriente dañado hasta el plano eléctrico completo
-            de tu remodelación. Cada trabajo se entrega dimensionado y
-            protegido según norma.
-          </p>
+          <h2 className="sec-title">Catálogo de servicios</h2>
         </div>
         <div className="services-grid">
           {SERVICES.map(({ icon: Icon, title, desc }) => (
@@ -232,9 +228,6 @@ function Footer() {
     <footer id="contacto" className="footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <span className="footer-badge">
-            <Zap size={16} strokeWidth={2.4} />
-          </span>
           <div>
             <b>Servicio Técnico Eléctrico</b>
             <span><MapPin size={12} /> Quito y valles aledaños</span>
