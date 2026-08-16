@@ -28,7 +28,6 @@ const TRUST_ITEMS = [
   "Seguridad",
   "Precisión",
   "Confianza",
-  "Instalaciones certificadas",
   "Atención a domicilio",
   "Presupuesto sin costo",
 ];
@@ -43,9 +42,9 @@ const SERVICES = [
   { icon: Zap, title: "Puestas a tierra", desc: "Instalación certificada que protege equipos y personas." },
   { icon: ShowerHead, title: "Duchas eléctricas", desc: "Circuito dedicado, instalado con norma de seguridad." },
   { icon: Fan, title: "Ventiladores y timbres", desc: "Instalación y conexión de ventiladores de techo y timbres." },
-  { icon: Snowflake, title: "Cableado para A/C y soterrados", desc: "Líneas dedicadas para aire acondicionado y tramos bajo piso." },
+  { icon: Snowflake, title: "Cableado por aire o soterrados", desc: "Líneas dedicadas a acometidas por aire y tramos por subsuelo." },
   { icon: FileText, title: "Planos eléctricos", desc: "Diseño del sistema eléctrico de tu proyecto antes de construir." },
-  { icon: Plug, title: "Acometidas", desc: "Conexión desde la red pública hasta tu medidor, según norma." },
+  { icon: Plug, title: "Acometidas", desc: "Conexión y Dimensionamiendo de conductor desde el medidor de suministro eléctrico público hasta el tablero principal de tu hogar según la norma NEC." },
 ];
 
 const WHY_STEPS = [
@@ -60,7 +59,7 @@ function Navbar() {
       <div className="container nav-row">
         <a href="#top" className="nav-brand">
           <img 
-            src="/owl.png" 
+            src="images/owl.png" 
             alt="ElectroHogar" 
             className="nav-brand-icon" 
             width="50" 
@@ -126,12 +125,12 @@ function Hero() {
         </div>
 
         <div className="hero-visual">
-          <video
-            src="/videos/owl.mp4"
-            autoPlay
-            muted
-            loop
-            playsInline
+          <img 
+            src="images/owl.png" 
+            alt="ElectroHogar" 
+            className="nav-brand-icon" 
+            width="auto" 
+            height="auto"
           />
         </div>
       </div>
@@ -160,6 +159,7 @@ function Services() {
     <section id="servicios" className="section">
       <div className="container">
         <div className="sec-head">
+          <span className="sec-eyebrow">¿Qué ofrezco?</span>
           <h2 className="sec-title">Catálogo de servicios</h2>
         </div>
         <div className="services-grid">
@@ -183,7 +183,7 @@ function WhyUs() {
     <section id="proceso" className="why-section">
       <div className="container">
         <div className="sec-head">
-          <span className="sec-eyebrow">Por qué trabajar conmigo</span>
+          <span className="sec-eyebrow">¿Por qué trabajar conmigo?</span>
           <h2 className="sec-title">Seguridad, precisión y confianza</h2>
         </div>
         <div className="why-grid">
